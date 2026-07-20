@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Student</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 420px;
+            margin: 80px auto;
+            padding: 25px;
+            background-color: #111;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(255,255,255,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 95%;
+            padding: 12px;
+            margin: 8px 0 15px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            background: linear-gradient(45deg, #ff006e, #fb5607, #ffbe0b, #06ffa5, #118ab2, #8338ec);
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        .home-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .home-link a {
+            text-decoration: none;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .home-link a:hover {
+            background: linear-gradient(45deg, #ff006e, #fb5607, #ffbe0b, #06ffa5, #118ab2, #8338ec);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2> Download Student Result</h2>
+
+    <form action="DownloadResult" method="post">
+
+        <label>Roll Number</label>
+        <input type="number" name="rollno" placeholder="Enter Roll Number" required>
+
+
+        <button type="submit">Download Student Result</button>
+
+    </form>
+
+    <div class="home-link">
+        <a href="index.html">Go To Home</a>
+    </div>
+</div>
+
+</body>
+</html>

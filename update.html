@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Student</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial;
+        }
+
+        .container {
+            width: 450px;
+            margin: 50px auto;
+            padding: 25px;
+            background-color: #111;
+            border-radius: 12px;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            background: linear-gradient(45deg, #ff006e, #fb5607, #ffbe0b, #06ffa5, #118ab2, #8338ec);
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        .home-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .home-link a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Update Student</h2>
+
+    <form action="update_student" method="post">
+
+        <input type="number" name="rollno" placeholder="Roll Number" required>
+        <input type="text" name="name" placeholder="Student Name" required>
+
+        <input type="number" name="english" placeholder="English Marks" required>
+        <input type="number" name="hindi" placeholder="Hindi Marks" required>
+        <input type="number" name="social_science" placeholder="Social Science Marks" required>
+        <input type="number" name="maths" placeholder="Maths Marks" required>
+        <input type="number" name="science" placeholder="Science Marks" required>
+        <input type="number" name="computer" placeholder="Computer Marks" required>
+
+        <button type="submit">Update Student</button>
+
+    </form>
+
+    <div class="home-link">
+        <a href="index.html">Go To Home</a>
+    </div>
+</div>
+
+</body>
+</html>

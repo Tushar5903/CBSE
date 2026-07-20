@@ -1,0 +1,91 @@
+<web-app>
+
+    <welcome-file-list>
+        <welcome-file>login.html</welcome-file>
+    </welcome-file-list>
+
+
+    <servlet>
+        <servlet-name>LoginInfo</servlet-name>
+        <servlet-class>LoginInfo</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginInfo</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+
+
+    <servlet>
+        <servlet-name>SignUp</servlet-name>
+        <servlet-class>SignUp</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SignUp</servlet-name>
+        <url-pattern>/signup</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AllStudent</servlet-name>
+        <servlet-class>AllStudent</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AllStudent</servlet-name>
+        <url-pattern>/total_student</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>AddStudent</servlet-name>
+        <servlet-class>AddStudent</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddStudent</servlet-name>
+        <url-pattern>/add_student</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>FindStudent</servlet-name>
+        <servlet-class>FindStudent</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FindStudent</servlet-name>
+        <url-pattern>/find_student</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>UpdateStudent</servlet-name>
+        <servlet-class>UpdateStudent</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateStudent</servlet-name>
+        <url-pattern>/update_student</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>DeleteStudent</servlet-name>
+        <servlet-class>DeleteStudent</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteStudent</servlet-name>
+        <url-pattern>/delete_student</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DownloadResult</servlet-name>
+        <servlet-class>DownloadResult</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DownloadResult</servlet-name>
+        <url-pattern>/DownloadResult</url-pattern>
+    </servlet-mapping>
+
+    <error-page>
+	<error-code>404</error-code>
+	<location>/WEB-INF/pages/404.html</location>
+    </error-page>
+
+</web-app>

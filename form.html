@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Add Student</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 480px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: #111;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 95%;
+            padding: 12px;
+            margin: 6px 0 12px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            background: linear-gradient(45deg, #ff006e, #fb5607, #ffbe0b, #06ffa5, #118ab2, #8338ec);
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        .home-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .home-link a {
+            text-decoration: none;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .home-link a:hover {
+            background: linear-gradient(45deg, #ff006e, #fb5607, #ffbe0b, #06ffa5, #118ab2, #8338ec);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Add Student</h2>
+
+        <form action="add_student" method="post">
+
+            <label for="rollno">Roll No. </label>
+            <input type="number" name="rollno" placeholder="Roll Number" required>
+            <label for="name">Student Name </label>
+            <input type="text" name="name" placeholder="Student Name" required>
+            <label for="english">English Marks </label>
+            <input type="number" name="english" placeholder="English Marks" required>
+            <label for="hindi">Hindi Marks </label>
+            <input type="number" name="hindi" placeholder="Hindi Marks" required>
+            <label for="social_science">Social Science Marks </label>
+            <input type="number" name="social_science" placeholder="Social Science Marks" required>
+            <label for="maths">Maths Marks </label>
+            <input type="number" name="maths" placeholder="Maths Marks" required>
+            <label for="science">Science Marks </label>
+            <input type="number" name="science" placeholder="Science Marks" required>
+            <label for="computer">Computer Marks </label>
+            <input type="number" name="computer" placeholder="Computer Marks" required>
+
+            <button type="submit">Add Student</button>
+
+        </form>
+
+        <div class="home-link">
+            <a href="index.html">Go To Home</a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

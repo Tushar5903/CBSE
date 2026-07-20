@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBSE WEBSITE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+
+        .section {
+            display: flex;
+            width: 80%;
+            margin: auto;
+            height: 500px;
+            margin-top: 160px;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 3rem;
+        }
+
+        ul li a:hover {
+            background: linear-gradient(45deg, #ff006e 0%, #fb5607 20%, #ffbe0b 40%, #06ffa5 60%, #118ab2 80%, #8338ec 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .right-section {
+            width: 50%;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+        }
+
+        .right-section img{
+            width: 450px;
+            border-radius: 12px;
+        }
+
+        .left-section {
+            width: 50%;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="section">
+        <div class="left-section">
+            <ul>
+                <li>
+                    <a href="add_student" class="add_student">1. Add New Student</a>
+                </li>
+                <li>
+                    <a href="find_student" class="find_student">2. Find Student Result</a>
+                </li>
+                <li>
+                    <a href="total_student" class="total_student">3. All Student Result</a>
+                </li>
+                <li>
+                    <a href="update_student" class="update_student">4. Update Student Result</a>
+                </li>
+                <li>
+                    <a href="delete_student" class="delete_student">5. Delete Student</a>
+                </li>
+		<li>
+                    <a href="DownloadResult.html" class="DownloadResult">6. Download Student Result</a>
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="right-section">
+            <img src="abc123.jpg"
+                alt="">
+        </div>
+    </div>
+
+</body>
+
+</html>
